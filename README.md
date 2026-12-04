@@ -29,6 +29,7 @@ cd bouncing-babies-v*-macos-arm64
 ./install.sh          # Installs Bouncing Babies.app to ~/Applications (--system for /Applications)
 ```
 To uninstall later: `./uninstall.sh` (add `--purge-data` to remove saved high scores).
+*(Running `./install.sh` clears macOS browser quarantine attributes and ad-hoc signs the bundle cleanly. If launching `Bouncing Babies.app` directly from Finder shows a Gatekeeper "damaged" warning because the app is not Apple-notarized, run `xattr -cr "Bouncing Babies.app"` once or use `./install.sh`.)*
 
 ### Windows (x86_64)
 Extract `bouncing-babies-v*-windows-x86_64.zip` and run in PowerShell:
@@ -48,7 +49,7 @@ To uninstall later: `.\uninstall-windows.ps1` (or remove **Bouncing Babies** fro
 - **Pause / Resume:** `P` or `Esc`
 - **Mute / Unmute All Audio:** `M`
 - **Toggle 1984 Music (keep fire/siren ambience & SFX):** `B`
-- **Help / About & Update Check:** `F1` *(in `v0.1.2+`)*
+- **Help / About & Update Check:** `F1`
 
 ## Highlights
 
